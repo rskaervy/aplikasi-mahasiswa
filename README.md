@@ -1,4 +1,4 @@
-# CRUD Mahasiswa App
+# CRUD Mahasiswa App (T3 Android Studio)
 
 Aplikasi Android sederhana untuk:
 - Input data mahasiswa
